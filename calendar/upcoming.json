@@ -1,31 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-01T23:51:37Z",
-  "collected_date_et": "2026-12-01",
-  "event_count": 34,
+  "collected_at_utc": "2026-12-02T22:43:13Z",
+  "collected_date_et": "2026-12-02",
+  "event_count": 32,
   "events": [
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "labor",
-      "event_id": "FRED:release_192:2026-12-01",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-01",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Job Openings and Labor Turnover Survey"
-    },
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "housing",
-      "event_id": "FRED:release_229:2026-12-01",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-01",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Construction Spending"
-    },
     {
       "attention_tier_hypothesis": "high",
       "category": "labor",
@@ -381,11 +359,11 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-01",
+  "horizon_end_et": "2027-12-02",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 9,
-    "fred_future_types": 20,
+    "fred_future_types": 18,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
