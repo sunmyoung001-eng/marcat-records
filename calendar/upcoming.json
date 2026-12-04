@@ -1,20 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-04T01:59:11Z",
-  "collected_date_et": "2026-12-03",
-  "event_count": 32,
+  "collected_at_utc": "2026-12-04T23:55:43Z",
+  "collected_date_et": "2026-12-04",
+  "event_count": 31,
   "events": [
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "labor",
-      "event_id": "FRED:release_180:2026-12-03",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-03",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Unemployment Insurance Weekly Claims Report"
-    },
     {
       "attention_tier_hypothesis": "high",
       "category": "labor",
@@ -359,7 +348,7 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-03",
+  "horizon_end_et": "2027-12-04",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 9,
