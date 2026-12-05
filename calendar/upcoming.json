@@ -1,20 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-04T23:55:43Z",
-  "collected_date_et": "2026-12-04",
-  "event_count": 31,
+  "collected_at_utc": "2026-12-05T09:01:32Z",
+  "collected_date_et": "2026-12-05",
+  "event_count": 30,
   "events": [
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "labor",
-      "event_id": "FRED:release_50:2026-12-04",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-04",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Employment Situation"
-    },
     {
       "attention_tier_hypothesis": "medium",
       "category": "labor",
@@ -348,11 +337,11 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-04",
+  "horizon_end_et": "2027-12-05",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 9,
-    "fred_future_types": 18,
+    "fred_future_types": 17,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
