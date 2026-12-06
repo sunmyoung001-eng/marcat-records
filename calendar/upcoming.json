@@ -1,7 +1,7 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-06T02:19:41Z",
-  "collected_date_et": "2026-12-05",
+  "collected_at_utc": "2026-12-06T14:24:17Z",
+  "collected_date_et": "2026-12-06",
   "event_count": 30,
   "events": [
     {
@@ -337,7 +337,7 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-05",
+  "horizon_end_et": "2027-12-06",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 9,
