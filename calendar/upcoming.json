@@ -1,20 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-09T18:56:43Z",
-  "collected_date_et": "2026-12-09",
-  "event_count": 28,
+  "collected_at_utc": "2026-12-10T09:33:33Z",
+  "collected_date_et": "2026-12-10",
+  "event_count": 27,
   "events": [
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "monetary_policy",
-      "event_id": "FederalReserve:fomc_meeting_end:2026-12-09",
-      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "scheduled_date_et": "2026-12-09",
-      "scheduled_time_et": null,
-      "source": "FederalReserve",
-      "time_verified": false,
-      "title": "FOMC meeting (planned end date)"
-    },
     {
       "attention_tier_hypothesis": "high",
       "category": "inflation",
@@ -315,10 +304,10 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-09",
+  "horizon_end_et": "2027-12-10",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
-    "fomc_future": 9,
+    "fomc_future": 8,
     "fred_future_types": 15,
     "fred_release_types": 22
   },
