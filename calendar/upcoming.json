@@ -1,31 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-10T09:33:33Z",
-  "collected_date_et": "2026-12-10",
-  "event_count": 27,
+  "collected_at_utc": "2026-12-11T06:36:01Z",
+  "collected_date_et": "2026-12-11",
+  "event_count": 25,
   "events": [
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "inflation",
-      "event_id": "FRED:release_10:2026-12-10",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-10",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Consumer Price Index"
-    },
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "labor",
-      "event_id": "FRED:release_180:2026-12-10",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-10",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Unemployment Insurance Weekly Claims Report"
-    },
     {
       "attention_tier_hypothesis": "medium",
       "category": "regional_survey",
@@ -304,11 +282,11 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-10",
+  "horizon_end_et": "2027-12-11",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 8,
-    "fred_future_types": 15,
+    "fred_future_types": 14,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
