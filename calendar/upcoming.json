@@ -1,42 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-17T01:46:49Z",
-  "collected_date_et": "2026-12-16",
-  "event_count": 23,
+  "collected_at_utc": "2026-12-17T11:39:47Z",
+  "collected_date_et": "2026-12-17",
+  "event_count": 20,
   "events": [
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "growth",
-      "event_id": "FRED:release_13:2026-12-16",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-16",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "G.17 Industrial Production and Capacity Utilization"
-    },
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "growth",
-      "event_id": "FRED:release_25:2026-12-16",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-16",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Manufacturing and Trade Inventories and Sales"
-    },
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "consumer",
-      "event_id": "FRED:release_9:2026-12-16",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-16",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Advance Monthly Sales for Retail and Food Services"
-    },
     {
       "attention_tier_hypothesis": "high",
       "category": "labor",
@@ -260,11 +227,11 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-16",
+  "horizon_end_et": "2027-12-17",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 8,
-    "fred_future_types": 12,
+    "fred_future_types": 9,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
