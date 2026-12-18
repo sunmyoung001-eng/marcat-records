@@ -1,53 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-18T00:33:00Z",
-  "collected_date_et": "2026-12-17",
-  "event_count": 20,
+  "collected_at_utc": "2026-12-18T06:33:38Z",
+  "collected_date_et": "2026-12-18",
+  "event_count": 16,
   "events": [
-    {
-      "attention_tier_hypothesis": "high",
-      "category": "labor",
-      "event_id": "FRED:release_180:2026-12-17",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-17",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Unemployment Insurance Weekly Claims Report"
-    },
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "inflation",
-      "event_id": "FRED:release_188:2026-12-17",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-17",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "U.S. Import and Export Price Indexes"
-    },
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "housing",
-      "event_id": "FRED:release_27:2026-12-17",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-17",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "New Residential Construction"
-    },
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "regional_survey",
-      "event_id": "FRED:release_351:2026-12-17",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-17",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Manufacturing Business Outlook Survey"
-    },
     {
       "attention_tier_hypothesis": "medium",
       "category": "housing",
@@ -227,11 +183,11 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-17",
+  "horizon_end_et": "2027-12-18",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "fomc_future": 8,
-    "fred_future_types": 9,
+    "fred_future_types": 7,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
