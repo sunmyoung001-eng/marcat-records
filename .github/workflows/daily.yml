@@ -86,6 +86,7 @@ jobs:
           PUBLIC_DIR: ${{ github.workspace }}/public/records
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           TEST_RUN_ID: manual-${{ github.run_id }}
+          MARCAT_STATE_DIR: live/data   # MARCAT-077: rolling input state, kept apart from the pinned seeds in data/
         run: python scripts/run_daily.py ${{ steps.guard.outputs.arg }}
       - name: Save engine state (private repo) then publish record (this repo)
         if: steps.guard.outputs.run == '1'
@@ -95,7 +96,7 @@ jobs:
           git config --global user.email bot@users.noreply.github.com
           (
             cd engine
-            git add data records
+            git add live records
             if git diff --cached --quiet; then
               echo "engine: no staged state changes"
             else
