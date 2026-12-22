@@ -88,6 +88,15 @@ jobs:
           TEST_RUN_ID: manual-${{ github.run_id }}
           MARCAT_STATE_DIR: live/data   # MARCAT-077: rolling input state, kept apart from the pinned seeds in data/
         run: python scripts/run_daily.py ${{ steps.guard.outputs.arg }}
+      - name: Publish Cat opinions (MARCAT-078; written once before the open, never blocks the forecast)
+        if: steps.guard.outputs.run == '1' && steps.guard.outputs.arg == ''
+        continue-on-error: true
+        timeout-minutes: 3
+        working-directory: engine
+        env:
+          PYTHONPATH: .
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/publish_cat_opinions.py --public ../public --data-dir live/data
       - name: Save engine state (private repo) then publish record (this repo)
         if: steps.guard.outputs.run == '1'
         run: |
@@ -107,6 +116,7 @@ jobs:
           (
             cd public
             git add records
+            if [ -d opinions ]; then git add opinions; fi
             if git diff --cached --quiet; then
               echo "public: no staged forecast changes"
             else
