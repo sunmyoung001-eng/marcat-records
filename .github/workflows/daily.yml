@@ -1,15 +1,15 @@
 name: daily-forecast
 on:
-  # MARCAT-054 Phase 8: publication cron intentionally disabled until every
-  # SuperCat passes the 48/48 operational gate and a separate release approval.
-  # This old forecast implementation remains versioned below but is hard-disabled.
+  # MARCAT-076 (R3): publication runs only when ops/forecast-release-gate.json is released, approved and 48/48.
+  # The Cloudflare scheduler dispatches this workflow 08:00-09:15 ET on weekdays and also checks the gate first.
+  # While the gate is locked every run stops at the gate job and publishes nothing.
   push:
     branches: [main]
     paths: ['.github/workflows/daily.yml', 'ops/forecast-release-gate.json']
   workflow_dispatch:
     inputs:
       force:
-        description: "Run outside the publish window (test only)"
+        description: "Run outside the publish window (isolated test record only, never public)"
         type: boolean
         default: false
 concurrency:
@@ -20,24 +20,30 @@ permissions:
 jobs:
   forecast_lock_verification:
     runs-on: ubuntu-latest
+    outputs:
+      released: ${{ steps.gate.outputs.released }}
     steps:
       - uses: actions/checkout@v4
-      - name: Enforce Phase 8 default-deny release lock
+      - name: Read the release gate (default deny)
+        id: gate
         run: |
           python3 - <<'PY'
-          import json
+          import json, os
           from pathlib import Path
-          x=json.loads(Path("ops/forecast-release-gate.json").read_text())
-          assert x["schema"]=="marcat-supercat-forecast-release-gate-v1"
-          assert x["state"]=="locked"
-          assert x["approved"] is False
-          assert x["verified_gate_count"] < x["required_gate_count"] == 48
-          print("FORECAST_LOCKED: no regular or manual publication")
+          x = json.loads(Path("ops/forecast-release-gate.json").read_text())
+          assert x["schema"] == "marcat-supercat-forecast-release-gate-v1"
+          released = (x.get("state") == "released" and x.get("approved") is True
+                      and x.get("required_gate_count") == 48 and x.get("verified_gate_count") == 48)
+          if not released:
+              assert x["state"] == "locked" and x["approved"] is False, "inconsistent release gate; fail closed"
+          print("FORECAST_RELEASED" if released else "FORECAST_LOCKED: no regular or manual publication")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"released={'true' if released else 'false'}\n")
           PY
   publish:
-    # Hard-stop independently of JSON or secrets. No schedule trigger and
-    # no workflow_dispatch/Worker call can run the old publisher.
-    if: ${{ false }}
+    # Runs only after the gate job read a released, approved 48/48 gate (MARCAT-076).
+    needs: forecast_lock_verification
+    if: needs.forecast_lock_verification.outputs.released == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
