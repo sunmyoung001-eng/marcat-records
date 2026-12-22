@@ -96,6 +96,7 @@ jobs:
         env:
           PYTHONPATH: .
           PYTHONUNBUFFERED: "1"
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}   # MARCAT-079: 거시Cat FRED extras
         run: python scripts/publish_cat_opinions.py --public ../public --data-dir live/data
       - name: Save engine state (private repo) then publish record (this repo)
         if: steps.guard.outputs.run == '1'
