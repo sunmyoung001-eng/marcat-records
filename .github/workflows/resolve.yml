@@ -1,0 +1,65 @@
+name: resolve-forecasts
+# MARCAT-076 (R3): scores published forecasts whose target session has closed. Each resolution is written once
+# under resolutions/<forecast sha256>/initial/<horizon>.json and never edited. Runs only while the release gate is
+# released, approved and 48/48; while it is locked nothing is resolved or committed here.
+on:
+  schedule:
+    - cron: '30 22 * * 1-5'
+    - cron: '30 1 * * 2-6'
+  workflow_dispatch:
+concurrency:
+  group: daily-forecast
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      released: ${{ steps.gate.outputs.released }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: gate
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          x = json.loads(Path("ops/forecast-release-gate.json").read_text())
+          released = (x.get("state") == "released" and x.get("approved") is True
+                      and x.get("required_gate_count") == 48 and x.get("verified_gate_count") == 48)
+          print("RELEASED: resolving" if released else "LOCKED: nothing to resolve publicly")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"released={'true' if released else 'false'}\n")
+          PY
+  resolve:
+    needs: gate
+    if: needs.gate.outputs.released == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: public }
+      - uses: actions/checkout@v4
+        with:
+          repository: sunmyoung001-eng/marcat
+          token: ${{ secrets.ENGINE_TOKEN }}
+          path: engine
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet numpy pandas requests
+      - name: Resolve matured horizons
+        working-directory: engine
+        env:
+          PYTHONPATH: .
+        run: python -m scripts.run_resolution --records ../public/records --out ../public/resolutions
+      - name: Commit new resolutions only
+        working-directory: public
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain -- records ops)" ]; then echo 'records/ops changed; refusing'; exit 1; fi
+          git add resolutions 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no new resolutions"; exit 0; fi
+          git config user.name marcat-bot
+          git config user.email bot@users.noreply.github.com
+          git commit -q -m "resolutions $(date -u +%F)"
+          git push -q
