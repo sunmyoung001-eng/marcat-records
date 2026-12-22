@@ -1,32 +1,38 @@
 {
   "schema": "marcat-supercat-forecast-release-gate-v1",
-  "state": "locked",
-  "approved": false,
+  "state": "released",
+  "approved": true,
   "required_gate_count": 48,
-  "verified_gate_count": 42,
+  "verified_gate_count": 48,
   "preconditions": [
     "8 SuperCat evidence",
     "8 verified MasterCat operational handoff gates",
     "separate forecast release authorization"
   ],
-  "reason": "User requires all SuperCat integrity checks before any Nasdaq forecast publication",
-  "note": "This is a documented HOLD. Actual gate count is a historical snapshot and not an automatic permission switch.",
-  "verified_at_utc": "2026-11-21T01:20:57Z",
+  "reason": "Owner approved Nasdaq forecast publication after the numeric SuperCats passed acceptance v2",
+  "note": "Released by the owner's explicit word. Revert to state=locked/approved=false to stop new publications; published records are never edited.",
+  "verified_at_utc": "2026-12-22T13:18:53Z",
   "department_gate_counts": {
-    "base": 5,
-    "vol": 5,
-    "asia": 5,
-    "opt": 5,
-    "trend": 5,
-    "macro": 5,
+    "base": 6,
+    "vol": 6,
+    "asia": 6,
+    "opt": 6,
+    "trend": 6,
+    "macro": 6,
     "cal": 6,
     "news": 6
   },
   "verified_operational_handoffs": [
+    "asia",
+    "base",
     "cal",
-    "news"
+    "macro",
+    "news",
+    "opt",
+    "trend",
+    "vol"
   ],
-  "remaining_operational_handoffs": 6,
+  "remaining_operational_handoffs": 0,
   "evidence": {
     "calendar_recovery_run_id": 44846089347,
     "calendar_recovery_attempt": 2,
@@ -43,5 +49,30 @@
       "proof_sha256": "4aa56546a9ccaf75d7db4d41aa8b92f06360b4d8e4a52e6fd270bd29d74ab7e3",
       "scope": "official Federal Reserve feed metadata-only private MasterCat consumption; no sentiment, direction, first-publication vintage or predictive qualification"
     }
+  },
+  "previous_locked_snapshot": {
+    "verified_gate_count": 42,
+    "verified_at_utc": "2026-11-21T01:20:57Z",
+    "department_gate_counts": {
+      "base": 5,
+      "vol": 5,
+      "asia": 5,
+      "opt": 5,
+      "trend": 5,
+      "macro": 5,
+      "cal": 6,
+      "news": 6
+    }
+  },
+  "release_authorization": {
+    "by": "owner",
+    "at_utc": "2026-12-22T13:18:53Z",
+    "words": "오늘 바로 발행",
+    "note": "owner chose to publish on 2026-12-22 without the planned 3-day v2 streak and private rehearsal"
+  },
+  "numeric_acceptance": {
+    "criteria": "numeric-acceptance-v2 (owner-adopted 2026-12-22)",
+    "evidence": "private marcat run 2026-12-22 ~13:00Z, 6/6 departments passed",
+    "diagnosis_sha256": "95a82f26f088c6451eb08596a8549803966c76effe8bb784b6a085d878466de5"
   }
 }
