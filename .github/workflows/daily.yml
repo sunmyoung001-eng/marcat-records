@@ -119,6 +119,7 @@ jobs:
             cd public
             git add records
             if [ -d opinions ]; then git add opinions; fi   # opinions are written once; a held day still gets its file
+            if [ -d news ]; then git add news; fi   # MARCAT-102: today's headline list, replaced each day
             if git diff --cached --quiet; then
               echo "public: no staged forecast changes"
             else
