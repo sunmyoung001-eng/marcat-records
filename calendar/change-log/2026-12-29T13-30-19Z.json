@@ -1,0 +1,17 @@
+{
+  "added": 2,
+  "added_ids": [
+    "BEA:release_53:2027-03-31",
+    "BEA:release_54:2027-03-31"
+  ],
+  "detected_by_marcat_at_utc": "2026-12-29T13:30:19Z",
+  "first_observed_by_marcat_not_source_publication": true,
+  "first_snapshot": false,
+  "forecast_changed": false,
+  "historical_archive_used": false,
+  "modified": 0,
+  "modified_ids": [],
+  "removed": 0,
+  "removed_ids": [],
+  "schema": "marcat-calendar-change-log-v1"
+}

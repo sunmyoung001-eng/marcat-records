@@ -1,20 +1,9 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-29T03:42:04Z",
-  "collected_date_et": "2026-12-28",
-  "event_count": 51,
+  "collected_at_utc": "2026-12-29T13:30:19Z",
+  "collected_date_et": "2026-12-29",
+  "event_count": 52,
   "events": [
-    {
-      "attention_tier_hypothesis": "medium",
-      "category": "regional_survey",
-      "event_id": "FRED:release_374:2026-12-28",
-      "official_url": "https://fred.stlouisfed.org/releases",
-      "scheduled_date_et": "2026-12-28",
-      "scheduled_time_et": null,
-      "source": "FRED",
-      "time_verified": false,
-      "title": "Texas Manufacturing Outlook Survey"
-    },
     {
       "attention_tier_hypothesis": "high",
       "category": "labor",
@@ -501,6 +490,28 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "BEA:release_53:2027-03-31",
+      "official_url": "https://www.bea.gov/news/schedule",
+      "scheduled_date_et": "2027-03-31",
+      "scheduled_time_et": null,
+      "source": "BEA",
+      "time_verified": false,
+      "title": "Gross Domestic Product"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "inflation",
+      "event_id": "BEA:release_54:2027-03-31",
+      "official_url": "https://www.bea.gov/news/schedule",
+      "scheduled_date_et": "2027-03-31",
+      "scheduled_time_et": null,
+      "source": "BEA",
+      "time_verified": false,
+      "title": "Personal Income and Outlays"
+    },
+    {
+      "attention_tier_hypothesis": "high",
       "category": "monetary_policy",
       "event_id": "FederalReserve:fomc_meeting_end:2027-04-28",
       "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
@@ -568,12 +579,12 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-28",
+  "horizon_end_et": "2027-12-29",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
-    "agency_future": 41,
+    "agency_future": 43,
     "fomc_future": 8,
-    "fred_future_types": 2,
+    "fred_future_types": 1,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
