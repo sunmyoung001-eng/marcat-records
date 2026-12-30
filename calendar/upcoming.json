@@ -1,8 +1,8 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-29T22:42:57Z",
-  "collected_date_et": "2026-12-29",
-  "event_count": 128,
+  "collected_at_utc": "2026-12-30T07:53:41Z",
+  "collected_date_et": "2026-12-30",
+  "event_count": 130,
   "events": [
     {
       "attention_tier_hypothesis": "high",
@@ -720,6 +720,17 @@
       "title": "Personal Income and Outlays"
     },
     {
+      "attention_tier_hypothesis": "medium",
+      "category": "housing",
+      "event_id": "Census:release_229:2027-04-01",
+      "official_url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+      "scheduled_date_et": "2027-04-01",
+      "scheduled_time_et": null,
+      "source": "Census",
+      "time_verified": false,
+      "title": "Construction Spending"
+    },
+    {
       "attention_tier_hypothesis": "high",
       "category": "labor",
       "event_id": "FRED:release_180:2027-04-01",
@@ -1411,14 +1422,25 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Unemployment Insurance Weekly Claims Report"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "labor",
+      "event_id": "FRED:release_180:2027-12-30",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-12-30",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Unemployment Insurance Weekly Claims Report"
     }
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-29",
+  "horizon_end_et": "2027-12-30",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
-    "agency_future": 43,
+    "agency_future": 44,
     "fomc_future": 8,
     "fred_future_types": 3,
     "fred_release_types": 22
