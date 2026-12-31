@@ -127,3 +127,12 @@ jobs:
               git push -q
             fi
           )
+      - name: Tell the site to rebuild its pages now (MARCAT-110; never blocks publication)
+        if: ${{ success() && steps.guard.outputs.run == '1' && steps.guard.outputs.arg == '' }}
+        continue-on-error: true
+        env:
+          TOKEN: ${{ secrets.ENGINE_TOKEN }}
+        run: |
+          curl -sS --fail-with-body -m 20 -X POST https://api.github.com/repos/sunmyoung001-eng/marcat/dispatches \
+            -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" -H "User-Agent: marcat-records" \
+            -d '{"event_type":"forecast-published"}'
