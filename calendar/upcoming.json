@@ -1,8 +1,8 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-30T22:46:07Z",
-  "collected_date_et": "2026-12-30",
-  "event_count": 130,
+  "collected_at_utc": "2026-12-31T07:56:39Z",
+  "collected_date_et": "2026-12-31",
+  "event_count": 131,
   "events": [
     {
       "attention_tier_hypothesis": "high",
@@ -744,6 +744,17 @@
     {
       "attention_tier_hypothesis": "high",
       "category": "labor",
+      "event_id": "BLS:release_50:2027-04-02",
+      "official_url": "https://www.bls.gov/schedule/2027/home.htm",
+      "scheduled_date_et": "2027-04-02",
+      "scheduled_time_et": null,
+      "source": "BLS",
+      "time_verified": false,
+      "title": "Employment Situation"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "labor",
       "event_id": "FRED:release_180:2027-04-08",
       "official_url": "https://fred.stlouisfed.org/releases",
       "scheduled_date_et": "2027-04-08",
@@ -1437,10 +1448,10 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2027-12-30",
+  "horizon_end_et": "2027-12-31",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
-    "agency_future": 44,
+    "agency_future": 45,
     "fomc_future": 8,
     "fred_future_types": 3,
     "fred_release_types": 22
