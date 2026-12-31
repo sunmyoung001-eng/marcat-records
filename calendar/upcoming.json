@@ -1,11 +1,11 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-31T07:56:39Z",
+  "collected_at_utc": "2026-12-31T13:39:24Z",
   "collected_date_et": "2026-12-31",
-  "event_count": 131,
+  "event_count": 153,
   "events": [
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2026-12-31",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -38,6 +38,17 @@
       "title": "Job Openings and Labor Turnover Survey"
     },
     {
+      "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_manufacturing:2027-01-05",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-01-05",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Manufacturing PMI"
+    },
+    {
       "attention_tier_hypothesis": "medium",
       "category": "trade",
       "event_id": "BEA:release_51:2027-01-07",
@@ -49,7 +60,7 @@
       "title": "U.S. International Trade in Goods and Services"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-01-07",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -58,6 +69,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Unemployment Insurance Weekly Claims Report"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_services:2027-01-07",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-01-07",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Services PMI"
     },
     {
       "attention_tier_hypothesis": "high",
@@ -93,7 +115,7 @@
       "title": "Producer Price Index"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-01-14",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -160,6 +182,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "growth",
+      "event_id": "FederalReserve:release_13:2027-01-15",
+      "official_url": "https://www.federalreserve.gov/releases/g17/",
+      "scheduled_date_et": "2027-01-15",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "G.17 Industrial Production and Capacity Utilization"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "housing",
       "event_id": "Census:release_27:2027-01-20",
       "official_url": "https://www.census.gov/economic-indicators/calendar-listview.html",
@@ -170,7 +203,18 @@
       "title": "New Residential Construction"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
+      "category": "earnings",
+      "event_id": "Company:earnings_nflx:2027-01-21",
+      "official_url": "https://ir.netflix.net/",
+      "scheduled_date_et": "2027-01-21",
+      "scheduled_time_et": null,
+      "source": "Company",
+      "time_verified": false,
+      "title": "Netflix earnings"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-01-21",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -190,6 +234,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Manufacturing Business Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "consumer",
+      "event_id": "ConferenceBoard:consumer_confidence:2027-01-26",
+      "official_url": "https://www.conference-board.org/topics/consumer-confidence/",
+      "scheduled_date_et": "2027-01-26",
+      "scheduled_time_et": null,
+      "source": "ConferenceBoard",
+      "time_verified": false,
+      "title": "Consumer Confidence Index"
     },
     {
       "attention_tier_hypothesis": "medium",
@@ -236,7 +291,7 @@
       "title": "Personal Income and Outlays"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-01-28",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -270,6 +325,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_manufacturing:2027-02-01",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-02-01",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Manufacturing PMI"
+    },
+    {
+      "attention_tier_hypothesis": "high",
       "category": "labor",
       "event_id": "BLS:release_192:2027-02-02",
       "official_url": "https://www.bls.gov/schedule/2027/home.htm",
@@ -278,6 +344,17 @@
       "source": "BLS",
       "time_verified": false,
       "title": "Job Openings and Labor Turnover Survey"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_services:2027-02-03",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-02-03",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Services PMI"
     },
     {
       "attention_tier_hypothesis": "medium",
@@ -302,7 +379,7 @@
       "title": "Productivity and Costs"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-02-04",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -335,7 +412,7 @@
       "title": "Consumer Price Index"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-02-11",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -401,6 +478,28 @@
       "title": "Advance Monthly Sales for Retail and Food Services"
     },
     {
+      "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-02-17",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-02-17",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "growth",
+      "event_id": "FederalReserve:release_13:2027-02-17",
+      "official_url": "https://www.federalreserve.gov/releases/g17/",
+      "scheduled_date_et": "2027-02-17",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "G.17 Industrial Production and Capacity Utilization"
+    },
+    {
       "attention_tier_hypothesis": "medium",
       "category": "housing",
       "event_id": "Census:release_27:2027-02-18",
@@ -412,7 +511,7 @@
       "title": "New Residential Construction"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-02-18",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -432,6 +531,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Manufacturing Business Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "consumer",
+      "event_id": "ConferenceBoard:consumer_confidence:2027-02-23",
+      "official_url": "https://www.conference-board.org/topics/consumer-confidence/",
+      "scheduled_date_et": "2027-02-23",
+      "scheduled_time_et": null,
+      "source": "ConferenceBoard",
+      "time_verified": false,
+      "title": "Consumer Confidence Index"
     },
     {
       "attention_tier_hypothesis": "medium",
@@ -467,7 +577,7 @@
       "title": "Personal Income and Outlays"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-02-25",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -489,6 +599,28 @@
       "title": "Construction Spending"
     },
     {
+      "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_manufacturing:2027-03-01",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-03-01",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Manufacturing PMI"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_services:2027-03-03",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-03-03",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Services PMI"
+    },
+    {
       "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "BLS:release_47:2027-03-04",
@@ -500,7 +632,7 @@
       "title": "Productivity and Costs"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-03-04",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -555,7 +687,7 @@
       "title": "Consumer Price Index"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-03-11",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -586,6 +718,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Empire State Manufacturing Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "growth",
+      "event_id": "FederalReserve:release_13:2027-03-15",
+      "official_url": "https://www.federalreserve.gov/releases/g17/",
+      "scheduled_date_et": "2027-03-15",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "G.17 Industrial Production and Capacity Utilization"
     },
     {
       "attention_tier_hypothesis": "medium",
@@ -643,7 +786,7 @@
       "title": "FOMC meeting (planned end date)"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-03-18",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -676,7 +819,7 @@
       "title": "New Residential Sales"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-03-25",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -696,6 +839,17 @@
       "source": "BLS",
       "time_verified": false,
       "title": "Job Openings and Labor Turnover Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "consumer",
+      "event_id": "ConferenceBoard:consumer_confidence:2027-03-30",
+      "official_url": "https://www.conference-board.org/topics/consumer-confidence/",
+      "scheduled_date_et": "2027-03-30",
+      "scheduled_time_et": null,
+      "source": "ConferenceBoard",
+      "time_verified": false,
+      "title": "Consumer Confidence Index"
     },
     {
       "attention_tier_hypothesis": "high",
@@ -731,7 +885,7 @@
       "title": "Construction Spending"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-04-01",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -740,6 +894,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Unemployment Insurance Weekly Claims Report"
+    },
+    {
+      "attention_tier_hypothesis": "high",
+      "category": "growth",
+      "event_id": "ISM:ism_manufacturing:2027-04-01",
+      "official_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "scheduled_date_et": "2027-04-01",
+      "scheduled_time_et": null,
+      "source": "ISM",
+      "time_verified": false,
+      "title": "ISM Manufacturing PMI"
     },
     {
       "attention_tier_hypothesis": "high",
@@ -754,6 +919,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-04-07",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-04-07",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-04-08",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -764,7 +940,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-04-15",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -797,7 +973,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-04-22",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -819,7 +995,7 @@
       "title": "FOMC meeting (planned end date)"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-04-29",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -830,7 +1006,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-05-06",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -841,7 +1017,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-05-13",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -864,6 +1040,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-05-19",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-05-19",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-05-20",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -885,7 +1072,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-05-27",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -896,7 +1083,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-06-03",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -918,7 +1105,7 @@
       "title": "FOMC meeting (planned end date)"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-06-10",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -940,7 +1127,7 @@
       "title": "Empire State Manufacturing Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-06-17",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -962,7 +1149,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-06-24",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -974,6 +1161,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-06-30",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-06-30",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-07-01",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -984,7 +1182,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-07-08",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -995,7 +1193,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-07-15",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1028,7 +1226,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-07-22",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1050,7 +1248,7 @@
       "title": "FOMC meeting (planned end date)"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-07-29",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1061,7 +1259,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-08-05",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1072,7 +1270,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-08-12",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1095,6 +1293,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-08-18",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-08-18",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-08-19",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1116,7 +1325,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-08-26",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1127,7 +1336,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-02",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1138,7 +1347,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-09",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1171,7 +1380,7 @@
       "title": "FOMC meeting (planned end date)"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-16",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1193,7 +1402,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-23",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1204,7 +1413,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-30",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1216,6 +1425,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-10-06",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-10-06",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-10-07",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1226,7 +1446,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-10-14",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1248,7 +1468,7 @@
       "title": "Empire State Manufacturing Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-10-21",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1281,7 +1501,7 @@
       "title": "FOMC meeting (planned end date)"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-10-28",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1292,7 +1512,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-11-04",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1303,7 +1523,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-11-10",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1337,6 +1557,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-11-17",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-11-17",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-11-18",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1358,7 +1589,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-11-24",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1369,7 +1600,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-02",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1381,6 +1612,17 @@
     },
     {
       "attention_tier_hypothesis": "high",
+      "category": "monetary_policy",
+      "event_id": "FederalReserve:fomc_minutes:2027-12-08",
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scheduled_date_et": "2027-12-08",
+      "scheduled_time_et": null,
+      "source": "FederalReserve",
+      "time_verified": false,
+      "title": "FOMC minutes"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-09",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1402,7 +1644,7 @@
       "title": "Empire State Manufacturing Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-16",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1424,7 +1666,7 @@
       "title": "Manufacturing Business Outlook Survey"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-23",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1435,7 +1677,7 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
-      "attention_tier_hypothesis": "high",
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-30",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1451,7 +1693,7 @@
   "horizon_end_et": "2027-12-31",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
-    "agency_future": 45,
+    "agency_future": 48,
     "fomc_future": 8,
     "fred_future_types": 3,
     "fred_release_types": 22
