@@ -1,0 +1,27 @@
+{
+  "added": 12,
+  "added_ids": [
+    "FRED:release_374:2027-01-25",
+    "FRED:release_374:2027-02-22",
+    "FRED:release_374:2027-03-29",
+    "FRED:release_374:2027-04-26",
+    "FRED:release_374:2027-06-01",
+    "FRED:release_374:2027-06-28",
+    "FRED:release_374:2027-07-26",
+    "FRED:release_374:2027-08-30",
+    "FRED:release_374:2027-09-27",
+    "FRED:release_374:2027-10-25",
+    "FRED:release_374:2027-12-01",
+    "FRED:release_374:2027-12-29"
+  ],
+  "detected_by_marcat_at_utc": "2026-12-31T22:39:48Z",
+  "first_observed_by_marcat_not_source_publication": true,
+  "first_snapshot": false,
+  "forecast_changed": false,
+  "historical_archive_used": false,
+  "modified": 0,
+  "modified_ids": [],
+  "removed": 0,
+  "removed_ids": [],
+  "schema": "marcat-calendar-change-log-v1"
+}

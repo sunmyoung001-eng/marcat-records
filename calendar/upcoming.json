@@ -1,8 +1,8 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2026-12-31T17:10:18Z",
+  "collected_at_utc": "2026-12-31T22:39:48Z",
   "collected_date_et": "2026-12-31",
-  "event_count": 153,
+  "event_count": 165,
   "events": [
     {
       "attention_tier_hypothesis": "medium",
@@ -234,6 +234,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Manufacturing Business Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-01-25",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-01-25",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
     },
     {
       "attention_tier_hypothesis": "medium",
@@ -534,6 +545,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-02-22",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-02-22",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "consumer",
       "event_id": "ConferenceBoard:consumer_confidence:2027-02-23",
       "official_url": "https://www.conference-board.org/topics/consumer-confidence/",
@@ -830,6 +852,17 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
+      "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-03-29",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-03-29",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
       "attention_tier_hypothesis": "high",
       "category": "labor",
       "event_id": "BLS:release_192:2027-03-30",
@@ -984,6 +1017,17 @@
       "title": "Unemployment Insurance Weekly Claims Report"
     },
     {
+      "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-04-26",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-04-26",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
       "attention_tier_hypothesis": "high",
       "category": "monetary_policy",
       "event_id": "FederalReserve:fomc_meeting_end:2027-04-28",
@@ -1084,6 +1128,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-06-01",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-06-01",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-06-03",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1158,6 +1213,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Unemployment Insurance Weekly Claims Report"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-06-28",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-06-28",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
     },
     {
       "attention_tier_hypothesis": "high",
@@ -1235,6 +1301,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Unemployment Insurance Weekly Claims Report"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-07-26",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-07-26",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
     },
     {
       "attention_tier_hypothesis": "high",
@@ -1337,6 +1414,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-08-30",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-08-30",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-02",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1414,6 +1502,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-09-27",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-09-27",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-09-30",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1488,6 +1587,17 @@
       "source": "FRED",
       "time_verified": false,
       "title": "Manufacturing Business Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-10-25",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-10-25",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
     },
     {
       "attention_tier_hypothesis": "high",
@@ -1601,6 +1711,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-12-01",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-12-01",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-02",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1678,6 +1799,17 @@
     },
     {
       "attention_tier_hypothesis": "medium",
+      "category": "regional_survey",
+      "event_id": "FRED:release_374:2027-12-29",
+      "official_url": "https://fred.stlouisfed.org/releases",
+      "scheduled_date_et": "2027-12-29",
+      "scheduled_time_et": null,
+      "source": "FRED",
+      "time_verified": false,
+      "title": "Texas Manufacturing Outlook Survey"
+    },
+    {
+      "attention_tier_hypothesis": "medium",
       "category": "labor",
       "event_id": "FRED:release_180:2027-12-30",
       "official_url": "https://fred.stlouisfed.org/releases",
@@ -1695,7 +1827,7 @@
   "source_status_summary": {
     "agency_future": 48,
     "fomc_future": 8,
-    "fred_future_types": 3,
+    "fred_future_types": 4,
     "fred_release_types": 22
   },
   "time_is_unknown_when_null": true
