@@ -3,7 +3,7 @@ name: resolve-forecasts
 # under resolutions/<forecast sha256>/initial/<horizon>.json and never edited. Runs only while the release gate is
 # released, approved and 48/48; while it is locked nothing is resolved or committed here.
 # MARCAT-111: the Cloudflare scheduler starts it at 16:16, 16:35, 17:16 and 17:35 ET. The runner scores today only once
-# the close has stopped moving; a run with nothing new changes nothing. The cron slots below are the fallback.
+# the close has stopped moving; a run with nothing new changes nothing. MARCAT-113: the same run writes the day's bond report. The cron slots below are the fallback.
 on:
   schedule:
     - cron: '30 22 * * 1-5'
@@ -94,8 +94,32 @@ jobs:
           git pull -q --rebase origin main
           git push -q
           echo "new=1" >> "$GITHUB_OUTPUT"
+      - name: Write the bond report, once per day (MARCAT-113; never blocks the scores)
+        id: bond
+        continue-on-error: true
+        working-directory: engine
+        env:
+          PYTHONPATH: .
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python -m scripts.publish_bond --public ../public
+      - name: Commit the new bond report only
+        id: bondreport
+        if: ${{ steps.bond.outcome == 'success' }}
+        continue-on-error: true
+        working-directory: public
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain -- . ':(exclude)bond')" ]; then echo 'unexpected change outside bond'; exit 1; fi
+          git add bond 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no new bond report"; exit 0; fi
+          git config user.name marcat-bot
+          git config user.email bot@users.noreply.github.com
+          git commit -q -m "bond report $(ls bond | sort | tail -1 | cut -c1-10)"
+          git pull -q --rebase origin main
+          git push -q
+          echo "new=1" >> "$GITHUB_OUTPUT"
       - name: Tell the site to rebuild its pages now (MARCAT-111; never blocks the scores)
-        if: ${{ success() && (steps.commit.outputs.new == '1' || steps.report.outputs.new == '1' || inputs.rebuild) }}
+        if: ${{ success() && (steps.commit.outputs.new == '1' || steps.report.outputs.new == '1' || steps.bondreport.outputs.new == '1' || inputs.rebuild) }}
         continue-on-error: true
         env:
           TOKEN: ${{ secrets.ENGINE_TOKEN }}
