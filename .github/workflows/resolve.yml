@@ -2,7 +2,7 @@ name: resolve-forecasts
 # MARCAT-076 (R3): scores published forecasts whose target session has closed. Each resolution is written once
 # under resolutions/<forecast sha256>/initial/<horizon>.json and never edited. Runs only while the release gate is
 # released, approved and 48/48; while it is locked nothing is resolved or committed here.
-# MARCAT-111: the Cloudflare scheduler starts it at 16:07, 16:35, 17:07 and 17:35 ET. The runner scores today only once
+# MARCAT-111: the Cloudflare scheduler starts it at 16:16, 16:35, 17:16 and 17:35 ET. The runner scores today only once
 # the close has stopped moving; a run with nothing new changes nothing. The cron slots below are the fallback.
 on:
   schedule:
