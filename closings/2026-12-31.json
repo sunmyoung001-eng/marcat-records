@@ -1,0 +1,150 @@
+{
+ "schema": "marcat-closing-v1",
+ "rules_version": "marcat-closing-rules-v1",
+ "session": "2026-12-31",
+ "uses_ai": false,
+ "forecast_effect": null,
+ "generated_at_utc": "2026-12-31T22:19:09Z",
+ "change": {
+  "prev_close": 24729.82,
+  "open": 24691.88,
+  "close": 24493.17,
+  "vs_prev": -0.00957,
+  "gap": -0.001534,
+  "vs_open": -0.008048
+ },
+ "title": "뚜렷한 이유 없이 0.96% 하락",
+ "title_en": "Nasdaq falls 0.96% with no clear reason",
+ "text": "이유를 든 곳은 MarketWatch 한 곳뿐이고, 물가를 꼽았습니다. 10년 국채금리도 0.14%p 올랐습니다. 하루 움직임으로는 평소 크기입니다.",
+ "text_en": "Only MarketWatch gave a reason: inflation. The 10-year yield also rose 0.14 pp. For a single day the size was normal.",
+ "links": [],
+ "cats": {
+  "news": {
+   "name": "뉴스Cat",
+   "name_en": "NewsCat",
+   "role": "moved",
+   "text": "마감 기사 1곳(MarketWatch)이 물가를 이유로 들었습니다. 국채금리, 지정학 긴장을 꼽은 곳도 있습니다.",
+   "text_en": "1 market story (MarketWatch) named inflation as the reason. Others pointed to Treasury yields and geopolitical tension.",
+   "facts": {
+    "reasons": [
+     {
+      "key": "inflation",
+      "publishers": [
+       "MarketWatch"
+      ]
+     },
+     {
+      "key": "yields",
+      "publishers": [
+       "WSJ"
+      ]
+     },
+     {
+      "key": "conflict",
+      "publishers": [
+       "WSJ"
+      ]
+     }
+    ]
+   }
+  },
+  "cal": {
+   "name": "달력Cat",
+   "name_en": "CalendarCat",
+   "role": "none",
+   "text": "22:30(한국 시각) 주간 실업수당 청구 발표 뒤 30분 동안 선물이 0.24% 올랐습니다. 평소 그 시간의 1.4배입니다.",
+   "text_en": "In the 30 minutes after Unemployment Insurance Weekly Claims Report (8:30 AM ET), futures rose 0.24%. That is 1.4 times the usual move for that half hour.",
+   "facts": {
+    "events": [
+     "Unemployment Insurance Weekly Claims Report"
+    ],
+    "largest": {
+     "title": "Unemployment Insurance Weekly Claims Report",
+     "hour_et": "08:30",
+     "move": 0.00244,
+     "times_usual": 1.43,
+     "futures": true
+    }
+   }
+  },
+  "asia": {
+   "name": "야간Cat",
+   "name_en": "OvernightCat",
+   "role": "none",
+   "text": "0.15% 낮게 시작해 장중에 0.80% 내렸습니다. 밤사이 일과는 관계가 적습니다.",
+   "text_en": "It opened 0.15% lower and fell 0.80% during the session. Little of the move came from overnight.",
+   "facts": {
+    "gap": -0.00153,
+    "session": -0.00805
+   }
+  },
+  "macro": {
+   "name": "거시Cat",
+   "name_en": "MacroCat",
+   "role": "cause",
+   "text": "10년 국채금리는 0.14%p 올라 5.20%입니다. 금리가 이유로 꼽힌 날과 맞습니다. 유가는 5.6% 올랐습니다.",
+   "text_en": "The 10-year Treasury yield rose 0.14 pp to 5.20%. That fits a day when rates were named as the reason. Oil rose 5.6%.",
+   "facts": {
+    "yield": 5.2,
+    "yield_change": 0.144,
+    "yield_rank": 0.99,
+    "oil_change": 0.0561
+   }
+  },
+  "base": {
+   "name": "기준Cat",
+   "name_en": "BaseCat",
+   "role": "none",
+   "text": "평소 크기의 움직임입니다. 큰 기업 8곳 가운데 7곳이 내렸습니다. 가장 많이 움직인 곳은 브로드컴 −1.7%, 엔비디아 −1.3%입니다.",
+   "text_en": "A normal daily move. 7 of 8 big companies fell, led by Broadcom (−1.7%) and Nvidia (−1.3%).",
+   "facts": {
+    "size_top": 0.433,
+    "big": {
+     "NVDA": -0.0133,
+     "AAPL": -0.0078,
+     "MSFT": -0.0105,
+     "AMZN": -0.0067,
+     "GOOGL": -0.0028,
+     "META": -0.0029,
+     "AVGO": -0.0174,
+     "TSLA": 0.0063
+    }
+   }
+  },
+  "vol": {
+   "name": "변동Cat",
+   "name_en": "VolCat",
+   "role": "none",
+   "text": "VIX가 5.2% 올라 17.7입니다. 지수와 반대로 움직이는 지표라 이유보다는 결과에 가깝습니다.",
+   "text_en": "The VIX rose 5.2% to 17.7. It moves against the index, so it is more a result than a reason.",
+   "facts": {
+    "vix": 17.69,
+    "vix_change": 0.0517,
+    "vix_rank": 0.56
+   }
+  },
+  "trend": {
+   "name": "추세Cat",
+   "name_en": "TrendCat",
+   "role": "none",
+   "text": "새로 넘거나 깨진 선은 없습니다. 지수는 50일선과 200일선 모두 아래에 있습니다.",
+   "text_en": "No line was crossed. The index is below both its 50-day and 200-day averages.",
+   "facts": {
+    "crossed": [],
+    "ma50": 24728.2,
+    "ma200": 25369.7
+   }
+  },
+  "opt": {
+   "name": "옵션Cat",
+   "name_en": "OptionsCat",
+   "role": "none",
+   "text": "단기 불안이 석 달 뒤 불안보다 작아 평소와 같습니다.",
+   "text_en": "Short-term fear stayed below three-month fear, as usual.",
+   "facts": {
+    "vix_ratio": 0.893,
+    "expiry": false
+   }
+  }
+ }
+}
