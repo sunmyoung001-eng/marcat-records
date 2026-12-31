@@ -2,6 +2,7 @@ name: resolve-forecasts
 # MARCAT-076 (R3): scores published forecasts whose target session has closed. Each resolution is written once
 # under resolutions/<forecast sha256>/initial/<horizon>.json and never edited. Runs only while the release gate is
 # released, approved and 48/48; while it is locked nothing is resolved or committed here.
+# MARCAT-110: the Cloudflare scheduler starts it at 17:35 and 17:55 ET; the cron slots below are the fallback.
 on:
   schedule:
     - cron: '30 22 * * 1-5'
@@ -63,3 +64,12 @@ jobs:
           git config user.email bot@users.noreply.github.com
           git commit -q -m "resolutions $(date -u +%F)"
           git push -q
+      - name: Tell the site to rebuild its pages now (MARCAT-110; never blocks the scores)
+        if: ${{ success() }}
+        continue-on-error: true
+        env:
+          TOKEN: ${{ secrets.ENGINE_TOKEN }}
+        run: |
+          curl -sS --fail-with-body -m 20 -X POST https://api.github.com/repos/sunmyoung001-eng/marcat/dispatches \
+            -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" -H "User-Agent: marcat-records" \
+            -d '{"event_type":"session-scored"}'
