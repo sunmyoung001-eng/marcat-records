@@ -2,12 +2,18 @@ name: resolve-forecasts
 # MARCAT-076 (R3): scores published forecasts whose target session has closed. Each resolution is written once
 # under resolutions/<forecast sha256>/initial/<horizon>.json and never edited. Runs only while the release gate is
 # released, approved and 48/48; while it is locked nothing is resolved or committed here.
-# MARCAT-110: the Cloudflare scheduler starts it at 17:35 and 17:55 ET; the cron slots below are the fallback.
+# MARCAT-111: the Cloudflare scheduler starts it at 16:07, 16:35, 17:07 and 17:35 ET. The runner scores today only once
+# the close has stopped moving; a run with nothing new changes nothing. The cron slots below are the fallback.
 on:
   schedule:
     - cron: '30 22 * * 1-5'
     - cron: '30 1 * * 2-6'
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: 'rebuild the site pages even when nothing new was scored'
+        type: boolean
+        default: false
 concurrency:
   group: daily-forecast
   cancel-in-progress: false
@@ -54,6 +60,7 @@ jobs:
           PYTHONPATH: .
         run: python -m scripts.run_resolution --records ../public/records --out ../public/resolutions
       - name: Commit new resolutions only
+        id: commit
         working-directory: public
         run: |
           set -euo pipefail
@@ -64,8 +71,9 @@ jobs:
           git config user.email bot@users.noreply.github.com
           git commit -q -m "resolutions $(date -u +%F)"
           git push -q
-      - name: Tell the site to rebuild its pages now (MARCAT-110; never blocks the scores)
-        if: ${{ success() }}
+          echo "new=1" >> "$GITHUB_OUTPUT"
+      - name: Tell the site to rebuild its pages now (MARCAT-111; never blocks the scores)
+        if: ${{ success() && (steps.commit.outputs.new == '1' || inputs.rebuild) }}
         continue-on-error: true
         env:
           TOKEN: ${{ secrets.ENGINE_TOKEN }}
