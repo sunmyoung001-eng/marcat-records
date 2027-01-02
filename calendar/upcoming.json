@@ -1,7 +1,7 @@
 {
   "classification": "official_future_schedule_public_dates_only",
-  "collected_at_utc": "2027-01-02T01:58:30Z",
-  "collected_date_et": "2027-01-01",
+  "collected_at_utc": "2027-01-02T12:12:53Z",
+  "collected_date_et": "2027-01-02",
   "event_count": 164,
   "events": [
     {
@@ -1811,7 +1811,7 @@
   ],
   "forecast_signal_approved": false,
   "historical_results_included": false,
-  "horizon_end_et": "2028-01-01",
+  "horizon_end_et": "2028-01-02",
   "schema": "marcat-future-calendar-v1",
   "source_status_summary": {
     "agency_future": 48,
